@@ -14,8 +14,8 @@ The diagram below shows how data is structured in the Parch & Posey database.
 * [x] Basic SQL
 * [x] SQL Joins
 * [x] SQL Aggregations 
-* [ ] SQL Subqueries & Temporary Tables **IN PROGRESS**
-* [ ] SQL Data Cleaning
+* [x] SQL Subqueries & Temporary Tables 
+* [ ] SQL Data Cleaning **IN PROGRESS**
 * [ ] [Advanced] SQL Window Functions
 * [ ] [Advanced] SQL Advanced JOINs & Performance Tuning
 * [ ] Congratulations!
